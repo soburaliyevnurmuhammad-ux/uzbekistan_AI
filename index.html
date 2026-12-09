@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>UzbekAI — Aqlli yordamchi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span></span><span></span><span></span></div>
+        <span>Uzbek<span class="brand-light">AI</span></span>
+      </div>
+      <button class="new-chat" id="newChat"><span>＋</span> Yangi suhbat</button>
+      <div class="side-label">SO‘NGGI SUHBATLAR</div>
+      <div class="history" id="history">
+        <div class="empty-history">Hozircha suhbatlar yo‘q</div>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="model-chip"><span class="status-dot"></span><div><b>Gemini 2.5 Flash</b><small>AI modeli</small></div></div>
+        <div class="sidebar-note">UzbekAI · Shaxsiy AI yordamchingiz</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuButton" aria-label="Menyuni ochish">☰</button>
+        <div class="top-title">AI yordamchi <span class="online-dot"></span></div>
+        <div class="top-right"><span class="secure-label">Maxfiy ulanish</span><span class="avatar">U</span></div>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="orb-wrap">
+            <div class="orb-shadow"></div>
+            <div class="orb">
+              <div class="orb-shine"></div>
+              <div class="orb-core"></div>
+            </div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+          </div>
+          <div class="eyebrow"><span></span> SUN’IY INTELLEKT YORDAMCHISI</div>
+          <h1>Salom! Men <span>UzbekAI</span></h1>
+          <p class="welcome-text">Bugun sizga qanday yordam bera olaman?</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="HTML va CSS nima ekanini sodda qilib tushuntir."><span>⌘</span><b>Dasturlashni o‘rganish</b><small>HTML, CSS va JavaScript</small></button>
+            <button class="suggestion" data-prompt="Menga yangi loyiha uchun 5 ta kreativ g‘oya ber."><span>✳</span><b>G‘oyalar topish</b><small>Yangi loyiha va startaplar</small></button>
+            <button class="suggestion" data-prompt="Ingliz tilini o‘rganish uchun boshlang‘ich reja tuzib ber."><span>文</span><b>O‘qishga yordam</b><small>Reja, izoh va mashqlar</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <div class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="UzbekAI’dan biror narsa so‘rang..." autocomplete="off"></textarea>
+          <div class="composer-bottom">
+            <span class="composer-hint">Enter — yuborish · Shift + Enter — yangi qator</span>
+            <button class="send-button" id="sendButton" type="submit" aria-label="Yuborish"><span>↑</span></button>
+          </div>
+        </form>
+        <div class="disclaimer">UzbekAI xato qilishi mumkin. Muhim ma’lumotlarni tekshirib ko‘ring.</div>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

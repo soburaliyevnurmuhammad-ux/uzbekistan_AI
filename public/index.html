@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="UzbekAI — aqlli yordamchingiz.">
+  <title>UzbekAI — Aqlli yordamchingiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span></span><span></span><span></span></div>
+        <span>Uzbek<span class="brand-light">AI</span></span>
+      </div>
+      <button class="new-chat" id="newChat"><span class="plus">＋</span> Yangi suhbat</button>
+      <div class="side-label">MENYU</div>
+      <button class="nav-item active"><span class="nav-icon">✳</span> Chat</button>
+      <button class="nav-item" id="historyNav"><span class="nav-icon">◷</span> Suhbatlar tarixi</button>
+      <div class="history-wrap">
+        <div class="side-label history-title">OXIRGI SUHBATLAR</div>
+        <div id="historyList" class="history-list"><p class="empty-history">Hozircha suhbat yo‘q</p></div>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="user-mini"><div class="avatar">U</div><div><b>Mehmon</b><small>UzbekAI foydalanuvchisi</small></div><span class="dots">···</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+        <div class="model-select"><span class="status-dot"></span> UzbekAI <span class="model-tag">Gemini</span></div>
+        <button class="top-action" id="clearChat" title="Suhbatni tozalash">↻ <span>Tozalash</span></button>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="orb-wrap">
+            <div class="orb-shadow"></div>
+            <div class="orb">
+              <div class="orb-gloss"></div>
+              <div class="orb-core"></div>
+              <div class="orb-ring ring-a"></div>
+              <div class="orb-ring ring-b"></div>
+            </div>
+          </div>
+          <div class="eyebrow"><span></span> SUN’IY INTELLEKT YORDAMCHISI</div>
+          <h1>Salom! Men <span>UzbekAI</span></h1>
+          <p class="welcome-copy">Bugun sizga qanday yordam bera olaman?</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Menga HTML va CSS ni o‘rganish rejasini tuzib ber."><span>⌘</span><b>Dasturlashni o‘rganish</b><small>O‘rganish rejasini tuzish</small></button>
+            <button class="suggestion" data-prompt="Sun’iy intellekt qanday ishlashini sodda tushuntir."><span>✧</span><b>Yangi bilimlar</b><small>Murakkab mavzuni tushunish</small></button>
+            <button class="suggestion" data-prompt="Menga kreativ loyiha g‘oyalarini taklif qil."><span>◈</span><b>G‘oyalar topish</b><small>Yangi loyiha uchun ilhom</small></button>
+            <button class="suggestion" data-prompt="Ushbu matnni chiroyli va tushunarli qilib yozib ber."><span>↗</span><b>Matn bilan ishlash</b><small>Yozish va tahrirlash</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-area">
+        <form class="composer" id="chatForm">
+          <textarea id="promptInput" rows="1" placeholder="UzbekAI'dan istalgan narsani so‘rang..." aria-label="Xabaringiz"></textarea>
+          <div class="composer-tools">
+            <div class="composer-hint"><span class="sparkle">✧</span> UzbekAI har doim yordamga tayyor</div>
+            <button class="send-button" id="sendButton" type="submit" aria-label="Yuborish"><span>↑</span></button>
+          </div>
+        </form>
+        <p class="disclaimer">UzbekAI ba’zan xato qilishi mumkin. Muhim ma’lumotlarni tekshirib ko‘ring.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
